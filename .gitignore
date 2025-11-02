@@ -1,0 +1,57 @@
+# Xcode
+.DS_Store
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+
+# Swift Package Manager
+/.build/
+/Packages/
+Package.resolved
+.swiftpm
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# Carthage
+Carthage/Build/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output/
+
+# Firebase / GoogleService
+GoogleService-Info.plist
+
+# User-specific
+*.swp
+*.idea/
+*.orig
+*.lock
+*.bak
+*.tmp
+*.log
+*.xcuserdatad
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+
+# Output files
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# SwiftLint / SwiftFormat cache
+.swiftlint.yml
+.swiftformat
+
+# Environment / secrets
+.env
+*.key
+*.pem
